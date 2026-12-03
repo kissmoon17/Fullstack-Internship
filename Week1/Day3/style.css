@@ -1,0 +1,217 @@
+/* 
+   Day 3 - CSS Fundamentals
+   Portfolio styling using:
+   selectors, box model, typography, display and positioning.
+*/
+
+/* 1. Universal selector and box model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body typography and page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f4f4f4;
+}
+
+/* 3. Header */
+header {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+/* 4. Navigation - inline links */
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 4px 8px;
+    padding: 5px 3px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #f0ad4e;
+}
+
+/* 5. Main content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+/* 6. Sections - margin, padding, border and box model */
+section {
+    background-color: #ffffff;
+    margin-bottom: 24px;
+    padding: 26px;
+    border: 1px solid #e2e2e2;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #222222;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+section h3 {
+    color: #444444;
+    margin: 12px 0;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* 7. About section and profile image */
+#about img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 16px 0;
+}
+
+/* 8. Skills list */
+#skills ul {
+    padding-left: 22px;
+}
+
+#skills li {
+    margin-bottom: 6px;
+}
+
+/* 9. Education table */
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+#education th,
+#education td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#education th {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+/* 10. Project links */
+#projects article {
+    padding: 16px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+#projects article:last-child {
+    border-bottom: none;
+}
+
+#projects a {
+    display: inline-block;
+    color: #9a5715;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+#projects a:hover {
+    text-decoration: underline;
+}
+
+/* 11. Contact form */
+#contact label {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+#contact input,
+#contact textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #d99a4e;
+    border-color: transparent;
+}
+
+#contact button {
+    display: inline-block;
+    background-color: #222222;
+    color: #ffffff;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #444444;
+}
+
+/* 12. Footer */
+footer {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 16px;
+}
+
+footer a {
+    color: #f0ad4e;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 13. Small positioning example:
+   The header sticks to the top while scrolling.
+   This uses the Day 3 position: sticky topic.
+*/
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Horizontal rules are not needed between styled sections. */
+hr {
+    display: none;
+}
