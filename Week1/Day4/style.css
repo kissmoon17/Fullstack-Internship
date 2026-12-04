@@ -1,46 +1,80 @@
-*{
+:root {
+    --primary: #4169e1;
+    --primary-dark: #294bb0;
+    --text: #292929;
+    --muted: #666;
+    --surface: #fff;
+    --background: #f7f5f0;
+    --soft-blue: #e9edf8;
+}
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f7f5f0;
-    color: #292929;
+    background-color: var(--background);
+    color: var(--text);
     line-height: 1.6;
-}   
+}
 
-.navbar{
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 20px 8%;
-    background-color: white;   
+    background-color: var(--surface);
 }
 
-.nav-links{
+.logo {
+    color: var(--text);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
     display: flex;
     gap: 30px;
 }
 
 .nav-links a {
-    text-decoration: none;  
-    color: #292929;
+    color: var(--text);
+    text-decoration: none;
 }
 
 .nav-links a:hover {
-    color: #4169e1;
+    color: var(--primary);
 }
- 
+
 .nav-button {
-    background-color:  #4169e1;
+    background-color: var(--primary);
     color: white;
+    border-radius: 5px;
     padding: 10px 18px;
     text-decoration: none;
-    border-radius: 5px;
+}
 
+.nav-button:hover,
+.hero-button:hover,
+.contact a:hover {
+    background-color: var(--primary-dark);
+}
+
+.nav-links a:focus-visible,
+.logo:focus-visible,
+.nav-button:focus-visible,
+.hero-button:focus-visible,
+.contact a:focus-visible {
+    outline: 3px solid #8ba3ef;
+    outline-offset: 4px;
 }
 
 .hero {
@@ -48,7 +82,7 @@ body {
     display: flex;
     align-items: center;
     padding: 80px 8%;
-    background-color: #e9edf8;
+    background-color: var(--soft-blue);
 }
 
 .hero-content {
@@ -56,7 +90,7 @@ body {
 }
 
 .hero-tag {
-    color: #4169e1;
+    color: var(--primary);
     font-weight: bold;
     letter-spacing: 2px;
     margin-bottom: 15px;
@@ -76,19 +110,16 @@ body {
 
 .hero-button {
     display: inline-block;
-    background-color: #4169e1;
+    background-color: var(--primary);
     color: white;
     padding: 12px 22px;
     text-decoration: none;
     border-radius: 5px;
 }
 
-.hero-button:hover {
-    background-color: #294bb0;
-}
 .services {
     padding: 80px 8%;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 .section-heading {
@@ -97,7 +128,7 @@ body {
 }
 
 .section-heading p {
-    color: #4169e1;
+    color: var(--primary);
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -130,12 +161,13 @@ body {
 }
 
 .service-card p {
-    color: #666;
+    color: var(--muted);
     line-height: 1.7;
 }
+
 .about {
     padding: 80px 8%;
-    background-color: #e9edf8;
+    background-color: var(--soft-blue);
 }
 
 .about-content {
@@ -145,7 +177,7 @@ body {
 }
 
 .about-tag {
-    color: #4169e1;
+    color: var(--primary);
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -162,12 +194,12 @@ body {
 }
 .contact {
     padding: 80px 8%;
-    background-color: white;
+    background-color: var(--surface);
     text-align: center;
 }
 
 .contact-content p {
-    color: #4169e1;
+    color: var(--primary);
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -179,32 +211,28 @@ body {
 
 .contact span {
     display: block;
-    color: #666;
+    color: var(--muted);
     margin-bottom: 25px;
 }
 
 .contact a {
     display: inline-block;
-    background-color: #4169e1;
+    background-color: var(--primary);
     color: white;
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
 }
 
-.contact a:hover {
-    background-color: #294bb0;
-}
-
 footer {
-    background-color: #292929;
+    background-color: var(--text);
     color: white;
     text-align: center;
     padding: 25px;
 }
+
 /* Tablet screens */
 @media (max-width: 768px) {
-
     .navbar {
         flex-direction: column;
         gap: 20px;
@@ -221,7 +249,6 @@ footer {
 
 /* Mobile screens */
 @media (max-width: 480px) {
-
     .nav-links {
         flex-direction: column;
         align-items: center;
@@ -245,8 +272,4 @@ footer {
     .contact h2 {
         font-size: 28px;
     }
-}
-
-html {
-    scroll-behavior: smooth;
 }
