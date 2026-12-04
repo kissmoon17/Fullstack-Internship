@@ -28,7 +28,7 @@ Created a responsive software company homepage for a fictional company called Te
 
 ## Folder Structure
 ```text
-Day-04/
+Day4/
 ├── index.html
 ├── style.css
 └── README.md
