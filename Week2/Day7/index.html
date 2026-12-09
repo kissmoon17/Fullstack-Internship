@@ -3,13 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 7 - Arrays and Objects</title>
+    <title>Day 7 - Student Result Analyzer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>JavaScript Arrays and Objects</h1>
-    
-  <script src="script.js"></script>
-    
+    <header>
+        <h1>Student Result Analyzer</h1>
+        <p>View and analyze student academic performance.</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Marks</h3>
+                <p id="averageMarks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Passed</h3>
+                <p id="passedStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Failed</h3>
+                <p id="failedStudents">0</p>
+            </div>
+        </section>
+
+        <section class="students-section">
+            <h2>Student Records</h2>
+
+            <div id="studentList" class="student-list">
+                <!-- Student records will appear here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Day 7 - JavaScript Arrays and Objects</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
