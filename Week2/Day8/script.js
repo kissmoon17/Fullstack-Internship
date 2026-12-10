@@ -1,7 +1,17 @@
-let heading = document.getElementById("heading");
+const button = document.getElementById("add");
+const input = document.getElementById("inn");
+const list = document.getElementById("lit");
 
-let button = document.getElementById("changeButton");
 
-button.addEventListener("click", function() {
-    heading.textContent = "I am learning DOM Manipulation!";
+button.addEventListener("click", ()=> {
+    const textInput = input.value;
+    const livvv = document.createElement("li");
+    livvv.textContent = textInput;
+    list.appendChild(livvv);
+
+
 });
+
+
+
+
