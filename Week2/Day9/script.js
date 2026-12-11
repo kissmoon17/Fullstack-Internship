@@ -6,6 +6,7 @@ const password = document.getElementById("password");
 const usernameError = document.getElementById("username-error");
 const emailError = document.getElementById("email-error");
 const passwordError = document.getElementById("password-error");
+const formSuccess = document.getElementById("form-success");
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -13,6 +14,7 @@ form.addEventListener("submit", (event) => {
     usernameError.textContent = "";
     emailError.textContent = "";
     passwordError.textContent = "";
+    formSuccess.textContent = "";
 
     let isValid = true;
     const nameValue = username.value.trim();
@@ -57,8 +59,7 @@ form.addEventListener("submit", (event) => {
     }
 
     if (isValid) {
-        console.log("Form submitted successfully!");
-        console.log("Name:", nameValue);
-        console.log("Email:", emailValue);
+        formSuccess.textContent = "Account created successfully.";
+        form.reset();
     }
 });

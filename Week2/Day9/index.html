@@ -6,24 +6,38 @@
     <title>Day 9 Form handling, regex validation, error display</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<h2>Create registration form with validation
-</h2>
 <body>
-    <form id="registration" novalidate>
-        <label for="username">Name:</label>
-        <input type="text" id="username" name="username" autocomplete="name" required aria-describedby="username-error"> <br>
-        <span id="username-error"></span> <br>
+    <main class="page">
+        <section class="registration-card" aria-labelledby="registration-title">
+            <header class="card-header">
+                <p class="eyebrow">Create account</p>
+                <h1 id="registration-title">Join the workspace</h1>
+            </header>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error"> <br>
-        <span id="email-error"></span> <br>
+            <form id="registration" novalidate>
+                <div class="form-field">
+                    <label for="username">Name</label>
+                    <input type="text" id="username" name="username" autocomplete="name" required aria-describedby="username-error">
+                    <span class="error" id="username-error"></span>
+                </div>
 
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" autocomplete="new-password" required aria-describedby="password-error"> <br>
-        <span id="password-error"></span> <br>
+                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                    <span class="error" id="email-error"></span>
+                </div>
 
-        <button type="submit">Register</button>
-    </form>
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password" required aria-describedby="password-error">
+                    <span class="error" id="password-error"></span>
+                </div>
+
+                <button type="submit">Create account</button>
+                <p class="success" id="form-success" role="status"></p>
+            </form>
+        </section>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
