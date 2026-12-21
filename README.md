@@ -91,9 +91,9 @@ Technologies:
 
 ## Progress
 
-- [ ] Week 1 – Web Foundation
-- [ ] Week 2 – JavaScript
-- [ ] Week 3 – React
+- [x] Week 1 – Web Foundation
+- [x] Week 2 – JavaScript
+- [x] Week 3 – React
 - [ ] Week 4 – Advanced React
 - [ ] Week 5 – Python and FastAPI
 - [ ] Week 6 – PostgreSQL and Authentication
