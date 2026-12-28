@@ -42,6 +42,12 @@ Day16/
     │   └── ProtectedRoute.jsx
     ├── data/
     │   └── products.js
+    ├── assets/
+    │   └── products/
+    │       ├── clay-mug.webp
+    │       ├── field-notes.webp
+    │       ├── shop-collection.webp
+    │       └── weekender-tote.webp
     ├── pages/
     │   ├── About.jsx
     │   ├── Contact.jsx
@@ -60,3 +66,12 @@ Day16/
 3. Click product cards and notice that each URL contains a different product ID.
 4. Change `isSignedIn` in `ProtectedRoute.jsx` to `false` to see the redirect behavior.
 5. Add a product to `products.js` and see how it appears in both the listing and details route.
+
+## Photo credits
+
+The small WebP product photos are from Unsplash and are used under the Unsplash License:
+
+- [Notebook photo by mimi lalaa](https://unsplash.com/photos/white-pen-on-white-notebook-9QtYDvBEgqQ)
+- [Ceramic mug photo by Katja Vogt](https://unsplash.com/photos/two-white-ceramic-mug-CipURjPCXOo)
+- [Tote photo by JIN Qin](https://unsplash.com/photos/a-canvas-tote-bag-hangs-on-a-pole-WR4Ev2iSMt4)
+- [Desk collection photo by Marissa Grootes](https://unsplash.com/photos/flat-lay-photography-of-cup-rings-and-notebook-oxEtH6wP2GM)
