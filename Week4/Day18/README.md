@@ -1,6 +1,6 @@
-# Day 18 — React Testing
+# Day 18 — Context API and Login State
 
-A React and Vite user directory used to practice component, interaction, and custom hook testing with Vitest and React Testing Library.
+A React and Vite exercise for sharing login state with Context API. The demo lets you sign in and out, and shows how separate components can read the same authentication state without passing it through props.
 
 ## Run the project
 
@@ -11,48 +11,29 @@ npm install
 npm run dev
 ```
 
-## Run the tests
+## Topics
 
-Run tests in watch mode while developing:
+- Context API and a provider that stores the current user
+- Authentication state: signed in and signed out
+- Prop drilling and reading shared state where it is needed
+- Basic state management with `useState`, `useContext`, and a custom `useAuth` hook
 
-```bash
-npm test
-```
+## Assignment
 
-Run the full suite once:
+Create login state using Context API. In this demo, submit a name and email to sign in. The dashboard and nested status panel read the user directly from context. Signing out clears the shared state and returns to the login form.
 
-```bash
-npm run test:run
-```
-
-## What the tests cover
-
-- `UserCard.test.jsx` checks rendered profile details, email and website links, and initials when there is no photo.
-- `ThemeContext.test.jsx` checks shared theme state, user interaction, and the disabled refresh state.
-- `useFetch.test.jsx` mocks the browser `fetch` API to check successful loading, refetching, and HTTP errors without relying on a live service.
-- `src/test/setup.js` loads the DOM matchers and cleans up rendered components after each test.
+This is a frontend learning demo. It does not connect to a server or authenticate credentials.
 
 ## Project structure
 
 ```text
 src/
+├── App.jsx
+├── main.jsx
 ├── components/
-│   ├── UserCard.jsx
-│   ├── UserCard.test.jsx
-│   ├── UserList.jsx
-│   └── Header.jsx
-├── context/
-│   ├── ThemeContext.jsx
-│   └── ThemeContext.test.jsx
-├── hooks/
-│   ├── useFetch.js
-│   └── useFetch.test.jsx
-├── pages/
-│   └── UserDirectory.jsx
-└── test/
-    └── setup.js
+│   ├── AuthStatus.jsx
+│   ├── Dashboard.jsx
+│   └── LoginForm.jsx
+└── context/
+    └── AuthContext.jsx
 ```
-
-## Testing concepts
-
-Tests query the page by accessible roles and visible text, then check what a user can see or do. `userEvent` exercises the theme button. The hook tests replace `fetch` with predictable responses, so success and error states can be checked without network access.
